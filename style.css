@@ -1,8 +1,53 @@
 body {
+    display: flex;
     margin: 0;
     padding: 0;
 }
 
-div {
-    color: red;
+@font-face {
+    font-family: Norse-Bold;
+    src: url("Norse-Bold.otf");
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.background {
+    height: 100vh;
+    width: auto;
+    object-fit: contain;
+}
+
+.odin-overlay {
+    display: flex;
+    position: relative;
+    padding: 8px;
+    bottom: 75vh;
+    background-color: rgba(0,0,0,.5);
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.odin-logo {
+    width: 15%;
+    height: auto;
+}
+
+.odin-text {
+    font-family: Norse-Bold;
+    font-size: 6rem;
+    color: white;
+}
+
+.attribution,a {
+    color: white;
+}
+
+.attribution {
+    text-align: center;
+    position: relative;
+    bottom: 18vh;
 }
