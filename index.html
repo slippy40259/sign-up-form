@@ -25,17 +25,17 @@
             <div class="form-row">
                 <div class="input-container">
                     <label for="first_name">First Name</label>
-                    <input type="text" name="first_name" id="first_name">
+                    <input type="text" name="first_name" id="first_name" pattern="^[a-zA-Z]+">
                 </div>
                 <div class="input-container">
                     <label for="last_name">Last Name</label>
-                    <input type="text" name="last_name" id="last_name">
+                    <input type="text" name="last_name" id="last_name" pattern="^[a-zA-Z]+">
                 </div>
             </div>
             <div class="form-row">
                 <div class="input-container">
                     <label for="email">Email</label>
-                    <input type="email" name="email" id="email">
+                    <input type="email" name="email" id="email" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
                 </div>
                 <div class="input-container">
                     <label for="phone">Phone Number</label>
@@ -45,15 +45,16 @@
             <div class="form-row">
                 <div class="input-container">
                     <label for="password">Password</label>
-                    <input type="password" name="password" id="password">
+                    <input type="password" name="password" id="password" pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$">
                 </div>
                 <div class="input-container">
-                    <label for="password">Confirm Password</label>
-                    <input type="password" name="confirm-password" id="confirm-password">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" name="confirm-password" id="confirm-password" pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$">
                 </div>
             </div>
         </form>
         <button type="submit">Create Account</button>
+        <div class="login-message">Already have an account? <span>Log in</span></div>
         <script src="script.js"></script>
     </div>
 </body>

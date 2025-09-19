@@ -95,17 +95,18 @@ label {
 
 input {
     border-color: #E5E7EB;
+    outline: none;
     border-radius: 5px;
     width: 20rem;
     height: 1.5rem;
 }
 
-input[type="password"]:invalid {
-    outline-color: red;
+input:invalid {
+    border-color: rgb(255, 38, 0);
 }
 
 input:focus {
-    outline-color: blue;
+    border-color: rgb(0, 132, 255);
 }
 
 button {
@@ -124,6 +125,22 @@ button {
     margin-bottom: 64px;
 }
 
+button:active {
+    background-color: #a8cc89;
+}
+
 .account {
     display: flex;
+}
+
+.login-message {
+    position: relative;
+    font-size: 1em;
+    font-family: sans-serif;
+    left: 64px;
+}
+
+span {
+    color: #596D48;
+    font-weight: bold;
 }
